@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio - Eman Gamal Ramadan</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; font-family: Arial, sans-serif; }
+body { color:#333; background-color:#f4f9ff; }
+
+/* Navbar */
+nav {
+  background: rgba(0,0,0,0.85);
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  position: sticky;
+  top:0;
+  z-index:100;
+}
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin-left:1rem;
+  font-weight:bold;
+}
+nav a:hover { color:#ff6f61; }
+
+/* Sections */
+section { padding:6rem 2rem; max-width:1200px; margin:auto; border-radius:20px; color:#fff; }
+h2 { text-align:center; margin-bottom:2rem; font-size:2.2rem; }
+
+/* About */
+#about { display:flex; flex-wrap:wrap; gap:2rem; align-items:center; justify-content:center; background:url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?crop=entropy&cs=tinysrgb&fit=max&w=1600&h=900') no-repeat center center/cover; }
+#about img { max-width:300px; border-radius:20px; border:5px solid #fff; box-shadow:0 10px 20px rgba(0,0,0,0.5);}
+#about .content { flex:1; background-color:rgba(0,0,0,0.5); padding:1.5rem; border-radius:15px;}
+#about p { line-height:1.6; }
+
+/* Services */
+#services { display:flex; flex-wrap:wrap; gap:2rem; justify-content:center; background:linear-gradient(135deg, #ff9a9e 0%, #fad0c4 100%); }
+.service-card { padding:2rem; border-radius:20px; flex:1 1 250px; text-align:center; background-color:rgba(0,0,0,0.3); }
+
+/* Portfolio */
+#portfolio { display:flex; flex-wrap:wrap; gap:2rem; justify-content:center; background:url('https://images.unsplash.com/photo-1519389950473-47ba0277781c?crop=entropy&cs=tinysrgb&fit=max&w=1600&h=900') no-repeat center center/cover; }
+.portfolio-item { flex:1 1 300px; overflow:hidden; border-radius:20px; cursor:pointer; background-color:rgba(0,0,0,0.4);}
+.portfolio-item img { width:100%; display:block; border-radius:20px; }
+
+/* Education */
+#education { background: linear-gradient(to right, #a1c4fd, #c2e9fb); }
+.edu-item { background-color: rgba(0,0,0,0.2); padding:1.5rem; border-radius:15px; margin-bottom:1.5rem; }
+
+/* Experience */
+#experience { background: linear-gradient(to right, #fbc2eb, #a6c1ee); }
+.exp-item { background-color: rgba(0,0,0,0.2); padding:1.5rem; border-radius:15px; margin-bottom:1.5rem; }
+.exp-item p { line-height:1.6; }
+
+/* Skills */
+#skills { background: linear-gradient(to right, #fdcbf1, #e6dee9); }
+.skill-item { background-color: rgba(0,0,0,0.2); padding:1.5rem; border-radius:15px; margin-bottom:1.5rem; }
+.skill-item p { line-height:1.6; }
+
+/* Achievements */
+#achievements { background: linear-gradient(to right, #ffecd2, #fcb69f); }
+.achieve-item { background-color: rgba(0,0,0,0.2); padding:1.5rem; border-radius:15px; margin-bottom:1.5rem; }
+.achieve-item p { line-height:1.6; }
+
+/* Contact */
+#contact { background: linear-gradient(to right, #a8edea, #fed6e3); padding:4rem 2rem; color:#333; }
+#contact form { display:flex; flex-direction:column; max-width:500px; margin:auto; gap:1rem; }
+#contact input, #contact textarea { padding:0.8rem; border-radius:10px; border:none; font-size:1rem; }
+#contact button { padding:1rem; border:none; border-radius:10px; background-color:#333; color:#fff; font-weight:bold; cursor:pointer;}
+#contact button:hover { background-color:#ff6f61; }
+#contact a { display:block; text-align:center; margin-top:1rem; color:#0077b5; text-decoration:none; font-weight:bold;}
+#contact a:hover { text-decoration:underline; }
+
+/* Footer */
+footer { text-align:center; padding:2rem; background-color:#333; color:#fff; }
+
+/* Responsive */
+@media(max-width:768px){
+  #about { flex-direction:column; text-align:center; }
+  nav { flex-direction:column; align-items:flex-start; }
+  nav a { margin:0.5rem 0; }
+}
+</style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+  <div>Eman Gamal Ramadan</div>
+  <div>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#education">Education</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#achievements">Achievements</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- About -->
+<section id="about">
+  <img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e?crop=faces&fit=crop&w=300&h=300" alt="Profile">
+  <div class="content">
+    <h2>Hello! I'm Eman Gamal Ramadan</h2>
+    <p>
+      I am a passionate Frontend Developer with deep expertise in building dynamic, responsive web applications using React.js. I enjoy transforming creative ideas into functional websites with clean code and intuitive UI. 
+      Currently, I am gaining hands-on experience through the "Rwad Misr Digital" training program, where I work on multiple frontend projects, applying modern practices and improving my problem-solving skills. 
+      Previously, I participated actively in IEEE Frontend activities at my university, collaborating with peers on designing and implementing interactive web interfaces. 
+      I am motivated by challenges, always eager to learn new technologies, explore innovative design patterns, and deliver excellent user experiences. 
+      My goal is to create applications that are both visually appealing and highly functional, with seamless performance and accessibility for all users.
+    </p>
+  </div>
+</section>
+
+<!-- Services -->
+<section id="services">
+  <h2>My Services</h2>
+  <div class="service-card">
+    <h3>React Frontend Development</h3>
+    <p>Developing interactive and responsive web applications with reusable components, modern state management, and best coding practices.</p>
+  </div>
+  <div class="service-card">
+    <h3>Web Design</h3>
+    <p>Crafting visually appealing interfaces using HTML, CSS, and responsive design principles to create smooth user experiences.</p>
+  </div>
+  <div class="service-card">
+    <h3>UI/UX Improvement</h3>
+    <p>Analyzing and enhancing website usability, navigation, and aesthetics to deliver enjoyable user experiences.</p>
+  </div>
+</section>
+
+<!-- Portfolio -->
+<section id="portfolio">
+  <h2>My Projects</h2>
+  <div class="portfolio-item">
+    <img src="./images/Screenshot 2025-08-18 014605.png" alt="Project 1">
+  </div>
+  <div class="portfolio-item">
+    <img src="./images/Screenshot 2025-08-18 014720.png" alt="Project 2">
+  </div>
+  <div class="portfolio-item">
+    <img src="./images/Screenshot 2025-08-18 014821.png" alt="Project 3">
+  </div>
+  
+
+<!-- Education -->
+<section id="education">
+  <h2>Education</h2>
+  <div class="edu-item">
+    <h3>Bachelor in Electronics Engineering</h3>
+    <p>Currently studying at Menoufia University, with focus on electronics and modern web technologies. Participated in projects involving frontend development and embedded systems.</p>
+  </div>
+</section>
+
+<!-- Experience -->
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="exp-item">
+    <h3>Rwad Misr Digital Program</h3>
+    <p>Engaged in practical frontend development tasks, building React.js applications, improving coding skills, and gaining experience with project management, teamwork, and version control. Worked on real projects that enhanced my technical and problem-solving abilities.</p>
+  </div>
+  <div class="exp-item">
+    <h3>IEEE Frontend Activities</h3>
+    <p>Collaborated with a team of students to develop interactive user interfaces, participate in coding challenges, and contribute to university projects. Learned teamwork, design thinking, and the importance of clean, maintainable code.</p>
+  </div>
+</section>
+
+<!-- Skills -->
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skill-item">
+    <p>Frontend Development: HTML5, CSS3, JavaScript, React.js, Responsive Design</p>
+    <p>UI/UX Design: Wireframing, Prototyping, User Testing, Adobe XD</p>
+    <p>Tools & Platforms: Git, GitHub, VS Code, Chrome DevTools, Figma</p>
+    <p>Soft Skills: Problem-solving, Collaboration, Communication, Time Management</p>
+  </div>
+</section>
+
+<!-- Achievements -->
+<section id="achievements">
+  <h2>Certificates & Achievements</h2>
+  <div class="achieve-item">
+    <p>Completed "Rwad Misr Digital" Training Program with focus on frontend development.</p>
+    <p>Active participant in IEEE Frontend projects, gaining practical experience and leadership skills.</p>
+    <p>Built multiple web applications from scratch, demonstrating ability to handle real-world projects.</p>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <h2>Contact Me</h2>
+  <form>
+    <input type="text" placeholder="Name" required>
+    <input type="email" placeholder="Email" value="khpppreg@gmail.com" required>
+    <input type="tel" placeholder="Phone" value="01146693422" required>
+    <textarea rows="5" placeholder="Your Message" required></textarea>
+    <button type="submit">Send</button>
+  </form>
+  <a href="https://www.linkedin.com/in/eman-gamal-60b4052ab" target="_blank">Connect with me on LinkedIn</a>
+</section>
+
+<!-- Footer -->
+<footer>
+  &copy; 2025 Eman Gamal Ramadan. All rights reserved.
+</footer>
+
+</body>
+</html>
